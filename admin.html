@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Адмін</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<h2>Адмін-панель</h2>
+
+<input id="name" placeholder="Назва">
+<input id="price" placeholder="Ціна">
+<select id="category">
+  <option value="vegetables">Овочі</option>
+  <option value="flowers">Квіти</option>
+  <option value="greens">Зелень</option>
+  <option value="berries">Ягоди</option>
+</select>
+
+<button onclick="addProduct()">Додати</button>
+
+<div id="admin-products"></div>
+
+<script src="js/data.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>
